@@ -1,6 +1,6 @@
 ---
 title: "PCB Reverse Engineering: Hunting a Hardware Trojan in Gerber Files"
-date: 2026-11-26
+date: 2026-07-26
 draft: false
 translationKey: "pcb-hardware-trojan-gerber"
 description: "A step-by-step guide to reading Gerber manufacturing files (.gbr), isolating a PCB's layers in gerbv, and spotting sabotage hidden in the copper of an open-source flight controller."

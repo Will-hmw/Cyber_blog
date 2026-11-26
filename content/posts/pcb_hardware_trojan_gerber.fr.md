@@ -1,6 +1,6 @@
 ---
 title: "Rétro-ingénierie PCB : traquer un hardware trojan dans des fichiers Gerber"
-date: 2026-11-26
+date: 2026-07-26
 draft: false
 translationKey: "pcb-hardware-trojan-gerber"
 description: "Guide pas à pas pour lire des fichiers de fabrication Gerber (.gbr), isoler les calques d'un circuit imprimé dans gerbv et repérer un sabotage caché dans le cuivre d'un contrôleur de vol open source."
